@@ -6,7 +6,7 @@
 #define ROWS 5
 #define COLS 10
 
-//test
+//test 
 void displayMenu();
 void displaySeatMap(int seats[ROWS][COLS]);
 void bookSeat(int seats[ROWS][COLS]);
